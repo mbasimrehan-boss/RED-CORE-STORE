@@ -4,6 +4,7 @@ session_start();
 include('includes/header.php'); 
 ?>
 
+
 <style>
     /* Specific styles for About Page to make it look "Heavy" */
     :root { --neon-red: #ff0000; }
